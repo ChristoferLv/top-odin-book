@@ -205,13 +205,13 @@ npm run dev
 ## Visualization
 
 Feed:
-<img width="1920" height="918" alt="the-odin-book-feed-screenshot" src="https://github.com/user-attachments/assets/265712fd-a5bb-4222-992e-8c1a2e20a1ce" />
+<img width="1920" height="919" alt="the-odin-book-feed-screenshot" src="https://github.com/user-attachments/assets/c5ad0f2e-e12e-49d5-9f32-8d19814bd2f3" />
 
 Profile page: 
 <img width="1920" height="918" alt="the-odin-book-profile-screenshot" src="https://github.com/user-attachments/assets/de062ca4-e8a3-473b-b277-ca9551dd5da5" />
 
 Search page:
-<img width="1920" height="918" alt="the-odin-book-search-page-screenshot" src="https://github.com/user-attachments/assets/4d93f323-a524-48c6-ae12-2583feb1fdb9" />
+<img width="1920" height="919" alt="the-odin-book-search-page-screenshot" src="https://github.com/user-attachments/assets/dd54a886-a43a-4005-9ccc-c1711d4f9ede" />
 
 ---
 
